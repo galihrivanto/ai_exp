@@ -1,0 +1,24 @@
+[project]
+name = "crewai-exp"
+version = "0.1.0"
+description = "CrewAI memory with openai vector stores"
+authors = [{name="syubidub", email="Your Name <you@example.com>"}]
+readme = "README.md"
+
+[tool.poetry]
+packages = [{include = "crewai-exp", from="src"}]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.14"
+crewai = "1.5.0"
+openai = "2.8.0"
+litellm = "^1.80.7"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+black = "^24.0.0"
+flake8 = "^7.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
